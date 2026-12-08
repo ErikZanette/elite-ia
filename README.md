@@ -4,12 +4,12 @@ A IA do Protocolo Elite, com o método do Antonio Kraychete, disponível 24 hora
 
 O que ela faz:
 
-- **Te dá o ponto de partida.** Escreva *"quero começar"*, responda as perguntas e receba o seu Plano de Desintoxicação.
+- **Te dá o ponto de partida.** Escreva *"quero começar"*, responda as perguntas e receba o seu ponto de partida para os 21 dias.
 - **Diz o que comer hoje.** Fale o dia em que você está e ela mostra o cardápio, com a quantidade certa para você.
 - **Lê rótulo.** Mande a foto dos ingredientes e receba o veredito: ✅ pode, ⚠️ atenção ou ❌ não entra, com a troca certa.
 - **Monta o prato.** Mande a foto da geladeira e ela monta a refeição com o que você tem em casa.
 - **Te salva fora de casa.** Mande a foto do cardápio do restaurante e ela diz o que pedir.
-- **Tira dúvidas.** Jejum, trocas, cortes baratos, lista de compras, Raio-X, sintomas dos primeiros dias.
+- **Tira dúvidas.** Jejum, trocas, cortes baratos, vísceras, lista de compras, sintomas dos primeiros dias.
 
 ## Como instalar
 
