@@ -9,7 +9,7 @@ O que ela faz:
 - **Lê rótulo.** Mande a foto dos ingredientes e receba o veredito: ✅ pode, ⚠️ atenção ou ❌ não entra, com a troca certa.
 - **Monta o prato.** Mande a foto da geladeira e ela monta a refeição com o que você tem em casa.
 - **Te salva fora de casa.** Mande a foto do cardápio do restaurante e ela diz o que pedir.
-- **Tira dúvidas.** Jejum, trocas, cortes baratos, vísceras, lista de compras, sintomas dos primeiros dias.
+- **Tira dúvidas.** Jejum, trocas, cortes baratos, vísceras, lista de compras, sintomas dos primeiros dias e o porquê da alimentação carnívora.
 
 ## Como instalar
 
